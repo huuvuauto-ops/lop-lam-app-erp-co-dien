@@ -1,0 +1,36 @@
+# Bí mật và khóa: không bao giờ đưa lên kho công khai
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa*
+id_ed25519*
+secrets*
+credentials*
+*token*
+*.secret
+
+# Dữ liệu khách hàng xuất từ phần mềm (CSV, Excel, cơ sở dữ liệu)
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.bak
+khach-hang*/
+du-lieu-that*/
+
+# Rác của máy
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
